@@ -61,7 +61,7 @@
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=nl4jQzm6nrQ",
       "description": "Лекция 9",
-      "date": "29-09-2026"
+      "date": "2-10-2026"
     },
     {
       "title": "Лекция 10.",
@@ -75,56 +75,77 @@
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=G9lp8UnjViw",
       "description": "Лекция 11",
-      "date": "---"
+      "date": "9-10-2026"
     },
     {
       "title": "Лекция 12.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=eyB7n9f-rEA",
       "description": "Лекция 12",
-      "date": "---"
+      "date": "13-10-2026"
     },
     {
       "title": "Лекция 13.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=O5USATwdQKE",
       "description": "Лекция 13",
-      "date": "---"
+      "date": "16-10-2026"
     },
     {
       "title": "Лекция 14.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=1R0zAfs4H4I",
       "description": "Лекция 14",
-      "date": "---"
+      "date": "20-10-2026"
     },
     {
       "title": "Лекция 15.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=MlUXnY7YPaU",
       "description": "Лекция 15",
-      "date": "---"
+      "date": "23-10-2026"
     },
     {
       "title": "Лекция 16.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=4Js6cq0keHI",
       "description": "Лекция 16",
-      "date": "---"
+      "date": "27-10-2026"
     },
     {
       "title": "Лекция 17.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=q7TQ5j-j-BI",
       "description": "Лекция 17",
-      "date": "---"
+      "date": "30-10-2026"
     },
     {
       "title": "Лекция 18.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=tHRFRbL0T0w",
       "description": "Лекция 18",
-      "date": "---"
+      "date": "2-11-2026"
+    },
+    {
+      "title": "Лекция 19.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KCTUbAAvSQs",
+      "description": "Лекция 19",
+      "date": "6-11-2026"
+    },
+    {
+      "title": "Лекция 20.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oXZJtuoorbQ",
+      "description": "Лекция 20",
+      "date": "9-11-2026"
+    },
+    {
+      "title": "Лекция 21.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hMvKRH0XopI",
+      "description": "Лекция 21",
+      "date": "13-11-2026"
     }
   ]
 }
