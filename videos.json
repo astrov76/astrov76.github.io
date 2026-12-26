@@ -124,7 +124,7 @@
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=tHRFRbL0T0w",
       "description": "Лекция 18",
-      "date": "2-11-2026"
+      "date": "3-11-2026"
     },
     {
       "title": "Лекция 19.",
@@ -138,35 +138,70 @@
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=oXZJtuoorbQ",
       "description": "Лекция 20",
-      "date": "9-11-2026"
+      "date": "10-11-2026"
     },
     {
       "title": "Лекция 21.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=hMvKRH0XopI",
       "description": "Лекция 21",
-      "date": "13-11-2026"
+      "date": "---"
     },
     {
       "title": "Лекция 22.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=QbSJuI7kcLc",
       "description": "Лекция 22",
-      "date": "16-11-2026"
+      "date": "---"
     },
     {
       "title": "Лекция 23.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=0ESWgpm3hrQ",
       "description": "Лекция 23",
-      "date": "20-11-2026"
+      "date": "---"
     },
     {
       "title": "Лекция 24.",
       "category": "Вышмат",
       "youtubeUrl": "https://www.youtube.com/watch?v=_H8m6uk30k8",
       "description": "Лекция 24",
-      "date": "23-11-2026"
+      "date": "---"
+    },
+    {
+      "title": "Лекция 25.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uWrqUq8JFkY",
+      "description": "Лекция 25",
+      "date": "---"
+    },
+    {
+      "title": "Лекция 26.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AAtUkBjtDL4",
+      "description": "Лекция 26",
+      "date": "---"
+    },
+    {
+      "title": "Лекция 27.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=N5I-wneZ8zQ",
+      "description": "Лекция 27",
+      "date": "---"
+    },
+    {
+      "title": "Лекция 28.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jl31IqN5rEQ",
+      "description": "Лекция 28",
+      "date": "---"
+    },
+    {
+      "title": "Лекция 29.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CBSr7_ItJ_o",
+      "description": "Лекция 29",
+      "date": "---"
     }
   ]
 }
