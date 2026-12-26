@@ -146,6 +146,27 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=hMvKRH0XopI",
       "description": "Лекция 21",
       "date": "13-11-2026"
+    },
+    {
+      "title": "Лекция 22.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QbSJuI7kcLc",
+      "description": "Лекция 22",
+      "date": "16-11-2026"
+    },
+    {
+      "title": "Лекция 23.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0ESWgpm3hrQ",
+      "description": "Лекция 23",
+      "date": "20-11-2026"
+    },
+    {
+      "title": "Лекция 24.",
+      "category": "Вышмат",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_H8m6uk30k8",
+      "description": "Лекция 24",
+      "date": "23-11-2026"
     }
   ]
 }
